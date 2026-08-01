@@ -1,0 +1,41 @@
+# Build-Ergebnisse ------------------------------------------------------------
+# Die EXE wird nicht eingecheckt. Sie haengt an einer Code-Signatur und wird
+# ueber die GitHub-Releases verteilt, nicht ueber das Repository.
+*.exe
+*.pdb
+*.obj
+bin/
+obj/
+
+# Aus den Quell-Assets erzeugte Dateien ---------------------------------------
+# Entstehen bei jedem Build neu aus assets/source/.
+assets/ld-logo.png
+assets/app.ico
+
+# Signatur und Pruefsummen ----------------------------------------------------
+release/
+*.pfx
+*.p12
+*.snk
+*.cer
+*.key
+
+# Werkzeuge und Betriebssystem ------------------------------------------------
+# Arbeitsdaten lokaler Werkzeuge, gehoeren nicht ins Repository.
+.claude/
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Interne Arbeitsunterlagen ---------------------------------------------------
+MARKETING-BRIEFING.md
+
+# Zwischenstaende -------------------------------------------------------------
+*.log
+*.tmp
+*.bak
+~$*
